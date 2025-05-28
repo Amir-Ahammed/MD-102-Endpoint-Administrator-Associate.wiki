@@ -57,6 +57,7 @@
 * **Structure**:
   - Everything is organized in a hierarchy: **Forest** (top level) > **Trees** (if multiple related domain structures) > **Domains** (e.g., `sales.mycompany.com`) > **Organizational Units (OUs)** (e.g., `US_Sales_Team` OU). This allows for clear organization and targeted policy application.
 
+[↑ Back to Top](#)  <!-- Links to the very top of the page -->
 ---
 
 ## Domain 
@@ -92,6 +93,7 @@ An Active Directory Domain is a logical grouping of users, computers, and device
 * **Policy Enforcement**: GPOs from the domain or OU level apply settings (e.g., firewall rules, software deployments) to users/computers.
 * **Replication**: Changes (e.g., new user accounts) replicate between DCs to ensure consistency (typically every 15–30 seconds).
 
+[↑ Back to Top](#)  <!-- Links to the very top of the page -->
 ---
 
 ## Azure AD Connect
