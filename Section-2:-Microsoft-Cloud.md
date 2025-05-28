@@ -1,12 +1,3 @@
-<details>
-<summary><b>📌 Jump To (Click to Expand)</b></summary>
-
-
-
-</details>
-
----
-
 # Introduction to Microsoft Cloud Solutions: Microsoft 365 and Azure <a name="1.0"></a>
 In today's digital world, **the cloud** is everywhere, and Microsoft stands as a giant in this space with two flagship offerings: **Microsoft 365** and **Microsoft Azure**. Together, they provide a vast array of tools and services that power businesses, individuals, and developers worldwide. Let's explore what they are and why they're considered a powerhouse.
 
