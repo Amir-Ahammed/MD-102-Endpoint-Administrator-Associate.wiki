@@ -1,4 +1,4 @@
-# Welcome to the Mastering Microsoft Infrastructure Wiki!
+# Welcome to the Microsoft Cloud & Hybrid Infrastructure Wiki!
 
 <details>
 <summary>📌 TOC (Click to Expand)</summary>
