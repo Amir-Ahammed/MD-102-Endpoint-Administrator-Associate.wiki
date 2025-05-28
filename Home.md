@@ -1,4 +1,4 @@
-# Welcome to the MD-102: Endpoint Administrator Associate wiki!
+# Welcome to the Endpoint Administrator Wiki!
 
 <details>
 <summary>📌 TOC (Click to Expand)</summary>
