@@ -16,7 +16,7 @@
 
 | Section          | Subtopics                                         |
 |------------------|---------------------------------------------------|
-| [Microsoft Cloud](Microsoft-Cloud)  | [M365](Microsoft-Cloud#M365) • [Azure](Microsoft-Cloud#Azure) • [Admin Portals](Microsoft-Cloud#Admin-Portals) |
+| [Microsoft Cloud](Microsoft-Cloud)  | [M365](Microsoft-Cloud#M365) • [Azure](Microsoft-Cloud#Microsoft-Azure) • [Admin Portals](Microsoft-Cloud#Admin-Portals) |
 | [Active Directory](Active-Directory) | [AD DS](Active-Directory#AD-DS) • [Domains](Active-Directory#Domains) • [Azure AD Connect](Active-Directory#Azure-AD-Connect) |
 | [Networking](Networking)       | [Remote Access](Networking#Remote-Access) • [DMZs](Networking#DMZs) • [Virtualization](Networking#Virtualization) |
 
