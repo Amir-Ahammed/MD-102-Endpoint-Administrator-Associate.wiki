@@ -1,22 +1,11 @@
 # Welcome to the MD-102: Endpoint Administrator Associate wiki!
 
 <details>
-<summary><b>📌 TOC (Click to Expand)</b></summary>
-
-| Section | Subtopics |
-|---------|-----------|
-| **Microsoft Cloud**  | [M365](#1.1) • [Azure](#1.2) • [Admin Portals](#1.3)          |
-| **Active Directory** | [AD DS](#2.0) • [Domains](#3.0) • [Azure AD Connect](#4.0)    |
-| **Networking**       | [Remote Access](#5.1) • [DMZs](#5.2) • [Virtualization](#5.3) |
-
-</details>
-
-<details>
 <summary>📌 TOC (Click to Expand)</summary>
 
 | Section          | Subtopics                                         |
 |------------------|---------------------------------------------------|
-| [Microsoft Cloud](Microsoft-Cloud)  | [M365](Microsoft-Cloud#M365) • [Azure](Microsoft-Cloud#Microsoft-Azure) • [Admin Portals](Microsoft-Cloud#Admin-Portals) |
+| [Microsoft Cloud](Microsoft-Cloud)  | [Microsoft 365](Microsoft-Cloud#Microsoft-365) • [Microsoft Azure](Microsoft-Cloud#Microsoft-Azure) • [Admin Portals](Microsoft-Cloud#Admin-Portals) |
 | [Active Directory](Active-Directory) | [AD DS](Active-Directory#AD-DS) • [Domains](Active-Directory#Domains) • [Azure AD Connect](Active-Directory#Azure-AD-Connect) |
 | [Networking](Networking)       | [Remote Access](Networking#Remote-Access) • [DMZs](Networking#DMZs) • [Virtualization](Networking#Virtualization) |
 
