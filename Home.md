@@ -1,4 +1,4 @@
-# Welcome to Microsoft Cloud & Hybrid Infrastructure Wiki!
+## Welcome to Microsoft Cloud & Hybrid Infrastructure Wiki!
 
 <details>
 <summary>📌 TOC (Click to Expand)</summary>
