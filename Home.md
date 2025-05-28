@@ -7,7 +7,7 @@
 |------------------|---------------------------------------------------|
 | [Microsoft Cloud](Microsoft-Cloud)  | [Microsoft 365](Microsoft-Cloud#Microsoft-365) • [Microsoft Azure](Microsoft-Cloud#Microsoft-Azure) • [Admin Portals](Microsoft-Cloud#Admin-Portals) |
 | [Active Directory](Active-Directory) | [AD DS](Active-Directory#AD-DS) • [Domain](Active-Directory#Domain) • [Azure AD Connect](Active-Directory#Azure-AD-Connect) |
-| [Networking](Networking)       | [Remote Access](Networking#Remote-Access) • [DMZs](Networking#Demilitarized-Zone) • [Virtualization](Networking#Virtualization) |
+| [Networking](Networking)       | [Remote Access](Networking#Remote-Access) • [DMZs](Networking#Virtualization) • [Virtualization](Networking#Virtualization) |
 
 </details>
 
