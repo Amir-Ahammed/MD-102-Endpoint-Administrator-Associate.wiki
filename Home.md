@@ -11,6 +11,17 @@
 
 </details>
 
+<details>
+<summary>📌 TOC (Click to Expand)</summary>
+
+| Section          | Subtopics                                         |
+|------------------|---------------------------------------------------|
+| [Microsoft Cloud](Microsoft-Cloud)  | [M365](Microsoft-Cloud#M365) • [Azure](Microsoft-Cloud#Azure) • [Admin Portals](Microsoft-Cloud#Admin-Portals) |
+| [Active Directory](Active-Directory) | [AD DS](Active-Directory#AD-DS) • [Domains](Active-Directory#Domains) • [Azure AD Connect](Active-Directory#Azure-AD-Connect) |
+| [Networking](Networking)       | [Remote Access](Networking#Remote-Access) • [DMZs](Networking#DMZs) • [Virtualization](Networking#Virtualization) |
+
+</details>
+
 
 ## Microsoft 365 Certified: Endpoint Administrator Associate
 Plan and execute an endpoint deployment strategy, using essential elements of modern management, co-management approaches, and Microsoft Intune integration.
