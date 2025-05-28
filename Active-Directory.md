@@ -94,7 +94,7 @@ An Active Directory Domain is a logical grouping of users, computers, and device
 
 ---
 
-## Active Directory Connect (Azure AD Connect)
+## Azure AD Connect
 **Azure AD Connect** is Microsoft’s hybrid identity bridge, synchronizing on-premises **Active Directory Domain Services (AD DS)** with **Microsoft Entra ID (formerly Azure AD)**. It enables seamless access to both cloud and on-premises resources with a single identity.
 
 ### 📌 Key Features of Azure AD Connect
