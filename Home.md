@@ -1,5 +1,6 @@
-Welcome to the MD-102-Endpoint-Administrator-Associate wiki!
+# Welcome to the MD-102-Endpoint-Administrator-Associate wiki!
 
+## TOC
 | Section | Subtopics |
 |---------|-----------|
 | **Microsoft Cloud**  | [M365](#1.1) • [Azure](#1.2) • [Admin Portals](#1.3)          |
