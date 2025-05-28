@@ -1,7 +1,7 @@
-## Microsoft Active Directory Domain Services (AD DS)
+# Microsoft Active Directory Domain Services (AD DS)
 **Microsoft Active Directory Domain Services (AD DS)** is a server role in Windows Server operating systems that allows administrators to manage and organize network resources. It provides a centralized and secure way to manage users, computers, and other network objects within an organization.
 
-### 🔷 What is AD DS?
+## AD DS
 **AD DS** is a **centralized database** that stores information about network resources. This includes:
 * **Users** (like employees, their usernames, passwords)
 * **Computers** (which machines are part of the network)
@@ -59,7 +59,7 @@
 
 ---
 
-### 🔷 What is a Domain in Active Directory? 
+## Domain 
 An Active Directory Domain is a logical grouping of users, computers, and devices that share a centralized directory database and security policies. It serves as the core boundary for authentication, resource management, and policy enforcement in an on-premises network.
 
 ### 📌 Key Features of an AD Domain
@@ -94,7 +94,7 @@ An Active Directory Domain is a logical grouping of users, computers, and device
 
 ---
 
-### 🔷 Active Directory Connect (Azure AD Connect)
+## Active Directory Connect (Azure AD Connect)
 **Azure AD Connect** is Microsoft’s hybrid identity bridge, synchronizing on-premises **Active Directory Domain Services (AD DS)** with **Microsoft Entra ID (formerly Azure AD)**. It enables seamless access to both cloud and on-premises resources with a single identity.
 
 ### 📌 Key Features of Azure AD Connect
