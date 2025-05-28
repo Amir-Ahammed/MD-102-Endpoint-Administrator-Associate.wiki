@@ -1,4 +1,4 @@
-# Welcome to the Endpoint Administrator Wiki!
+# Welcome to the Microsoft Infrastructure Wiki!
 
 <details>
 <summary>📌 TOC (Click to Expand)</summary>
