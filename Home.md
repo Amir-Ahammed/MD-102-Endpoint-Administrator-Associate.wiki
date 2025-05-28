@@ -1,7 +1,7 @@
 ## Welcome to Microsoft Cloud & Hybrid Infrastructure Wiki!
+*Your definitive guide to AD DS, Azure, M365, and secure networking*  
 
-<details>
-<summary>📌 TOC (Click to Expand)</summary>
+**Quick Navigation**  
 
 | Section          | Subtopics                                         |
 |------------------|---------------------------------------------------|
@@ -9,4 +9,3 @@
 | [Microsoft Cloud](Microsoft-Cloud)  | [Microsoft 365](Microsoft-Cloud#Microsoft-365) • [Microsoft Azure](Microsoft-Cloud#Microsoft-Azure) • [Admin Portals](Microsoft-Cloud#Admin-Portals) |
 | [Networking](Networking)       | [Remote Access](Networking#Remote-Access) • [DMZs](Networking#Virtualization) • [Virtualization](Networking#Virtualization) |
 
-</details>
