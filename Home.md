@@ -1,14 +1,18 @@
-# Welcome to the MD-102-Endpoint-Administrator-Associate wiki!
+# Welcome to the MD-102: Endpoint Administrator Associate wiki!
 
-## TOC
+<details>
+<summary><b>📌 TOC (Click to Expand)</b></summary>
+
 | Section | Subtopics |
 |---------|-----------|
 | **Microsoft Cloud**  | [M365](#1.1) • [Azure](#1.2) • [Admin Portals](#1.3)          |
 | **Active Directory** | [AD DS](#2.0) • [Domains](#3.0) • [Azure AD Connect](#4.0)    |
 | **Networking**       | [Remote Access](#5.1) • [DMZs](#5.2) • [Virtualization](#5.3) |
 
+</details>
 
-# Microsoft 365 Certified: Endpoint Administrator Associate
+
+## Microsoft 365 Certified: Endpoint Administrator Associate
 Plan and execute an endpoint deployment strategy, using essential elements of modern management, co-management approaches, and Microsoft Intune integration.
 
 **Assessed**
