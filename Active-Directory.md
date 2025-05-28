@@ -57,7 +57,7 @@
 * **Structure**:
   - Everything is organized in a hierarchy: **Forest** (top level) > **Trees** (if multiple related domain structures) > **Domains** (e.g., `sales.mycompany.com`) > **Organizational Units (OUs)** (e.g., `US_Sales_Team` OU). This allows for clear organization and targeted policy application.
 
-[↑](#)  <!-- Links to the very top of the page -->
+[↑ Back to Top](#)  <!-- Links to the very top of the page -->
 
 ## Domain 
 An Active Directory Domain is a logical grouping of users, computers, and devices that share a centralized directory database and security policies. It serves as the core boundary for authentication, resource management, and policy enforcement in an on-premises network.
