@@ -124,5 +124,4 @@ An Active Directory Domain is a logical grouping of users, computers, and device
   - **AD FS**: Redirects to on-premises federation service for auth.
 
 [↑ Back to Top](#)  <!-- Links to the very top of the page -->
-
 ---
